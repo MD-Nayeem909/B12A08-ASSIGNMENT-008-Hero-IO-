@@ -1,0 +1,506 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1603791452906-bf3b1e4b6e4d",
+    "title": "SnapPix",
+    "companyName": "Visionary Labs",
+    "id": 1,
+    "description": "A creative photo editor packed with AI filters and instant sharing options.",
+    "size": 48,
+    "reviews": 52000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 11000 },
+      { "name": "5 star", "count": 35500 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+    "title": "FitTrack Pro",
+    "companyName": "CoreMotion Inc.",
+    "id": 2,
+    "description": "Track workouts, monitor heart rate, and achieve your fitness goals effortlessly.",
+    "size": 65,
+    "reviews": 37400,
+    "ratingAvg": 4.5,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 22200 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
+    "title": "Foodify",
+    "companyName": "EatSmart Studios",
+    "id": 3,
+    "description": "Discover restaurants, explore menus, and get food delivered fast.",
+    "size": 55,
+    "reviews": 61000,
+    "ratingAvg": 4.7,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 14000 },
+      { "name": "5 star", "count": 37500 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    "title": "TaskFlow",
+    "companyName": "Productive Minds",
+    "id": 4,
+    "description": "Organize your daily tasks and projects using smart automation tools.",
+    "size": 39,
+    "reviews": 15400,
+    "ratingAvg": 4.3,
+    "downloads": 460000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 6200 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "title": "CodeCraft",
+    "companyName": "DevNation",
+    "id": 5,
+    "description": "Learn to code interactively with hundreds of coding challenges and tutorials.",
+    "size": 72,
+    "reviews": 48000,
+    "ratingAvg": 4.8,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 9000 },
+      { "name": "5 star", "count": 34300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1525186402429-b4ff38bedbec",
+    "title": "SoundSphere",
+    "companyName": "EchoWave Media",
+    "id": 6,
+    "description": "Stream your favorite music with high fidelity and zero ads.",
+    "size": 82,
+    "reviews": 127000,
+    "ratingAvg": 4.9,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 2500 },
+      { "name": "2 star", "count": 3200 },
+      { "name": "3 star", "count": 6500 },
+      { "name": "4 star", "count": 22000 },
+      { "name": "5 star", "count": 93000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1581090700227-1e37b190418e",
+    "title": "TravelMate",
+    "companyName": "GoBeyond Tech",
+    "id": 7,
+    "description": "Plan, book, and explore your dream destinations with ease.",
+    "size": 61,
+    "reviews": 30400,
+    "ratingAvg": 4.4,
+    "downloads": 920000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1800 },
+      { "name": "3 star", "count": 3800 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 15600 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1587825140708-6b850fd2c23a",
+    "title": "NoteNest",
+    "companyName": "IdeaSync",
+    "id": 8,
+    "description": "Capture your ideas, to-dos, and inspirations in one elegant app.",
+    "size": 24,
+    "reviews": 8300,
+    "ratingAvg": 4.2,
+    "downloads": 320000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 3200 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "LangLearn",
+    "companyName": "GlobalTongue",
+    "id": 9,
+    "description": "Master new languages with interactive exercises and real-time feedback.",
+    "size": 58,
+    "reviews": 99000,
+    "ratingAvg": 4.8,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2200 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 16000 },
+      { "name": "5 star", "count": 74300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+    "title": "MindEase",
+    "companyName": "Wellbeing Labs",
+    "id": 10,
+    "description": "Meditation and sleep app to help you relax and stay mindful.",
+    "size": 46,
+    "reviews": 27500,
+    "ratingAvg": 4.7,
+    "downloads": 740000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 16300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1611175694983-0cfb8d0d9a6a",
+    "title": "CryptoVault",
+    "companyName": "BlockSecure",
+    "id": 11,
+    "description": "Manage and trade cryptocurrencies securely with live market insights.",
+    "size": 79,
+    "reviews": 66000,
+    "ratingAvg": 4.4,
+    "downloads": 2700000,
+    "ratings": [
+      { "name": "1 star", "count": 2200 },
+      { "name": "2 star", "count": 2600 },
+      { "name": "3 star", "count": 6400 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 42800 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d",
+    "title": "EduLink",
+    "companyName": "SmartLearn Systems",
+    "id": 12,
+    "description": "An all-in-one platform for online learning and course management.",
+    "size": 70,
+    "reviews": 40200,
+    "ratingAvg": 4.6,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1800 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 9000 },
+      { "name": "5 star", "count": 25300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1587614382346-4ec73e5f4b7d",
+    "title": "WeatherWay",
+    "companyName": "SkyTech",
+    "id": 13,
+    "description": "Accurate weather forecasts and climate alerts powered by AI.",
+    "size": 33,
+    "reviews": 18400,
+    "ratingAvg": 4.3,
+    "downloads": 630000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 6000 },
+      { "name": "5 star", "count": 8500 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1556742400-b5d3f6b4a54d",
+    "title": "Shoply",
+    "companyName": "BuySmart Co.",
+    "id": 14,
+    "description": "Shop smarter with personalized deals and one-click checkout.",
+    "size": 59,
+    "reviews": 91000,
+    "ratingAvg": 4.5,
+    "downloads": 3200000,
+    "ratings": [
+      { "name": "1 star", "count": 3500 },
+      { "name": "2 star", "count": 4200 },
+      { "name": "3 star", "count": 7000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 61300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "title": "GameVerse",
+    "companyName": "Pixel Studios",
+    "id": 15,
+    "description": "Access hundreds of free games and compete globally on leaderboards.",
+    "size": 120,
+    "reviews": 188000,
+    "ratingAvg": 4.8,
+    "downloads": 9800000,
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 6000 },
+      { "name": "3 star", "count": 11000 },
+      { "name": "4 star", "count": 32000 },
+      { "name": "5 star", "count": 135000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1581093588401-7b8b6a9f4d8f",
+    "title": "Budgetly",
+    "companyName": "FinSmart Apps",
+    "id": 16,
+    "description": "Manage expenses, track bills, and achieve financial goals easily.",
+    "size": 44,
+    "reviews": 22800,
+    "ratingAvg": 4.6,
+    "downloads": 710000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 11500 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    "title": "ChatConnect",
+    "companyName": "Talkify Labs",
+    "id": 17,
+    "description": "Instant messaging and video calls with global connectivity.",
+    "size": 92,
+    "reviews": 142000,
+    "ratingAvg": 4.7,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 34000 },
+      { "name": "5 star", "count": 87000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "title": "CalmSpace",
+    "companyName": "Zen Labs",
+    "id": 18,
+    "description": "Breathing exercises and ambient sounds for relaxation and focus.",
+    "size": 41,
+    "reviews": 18200,
+    "ratingAvg": 4.8,
+    "downloads": 640000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 11400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "LearnBeat",
+    "companyName": "AudioAcademy",
+    "id": 19,
+    "description": "Podcasts and audiobooks that inspire and educate on the go.",
+    "size": 64,
+    "reviews": 33000,
+    "ratingAvg": 4.5,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1700 },
+      { "name": "3 star", "count": 3800 },
+      { "name": "4 star", "count": 8900 },
+      { "name": "5 star", "count": 17400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0",
+    "title": "SecureVault",
+    "companyName": "DataSafe Ltd.",
+    "id": 20,
+    "description": "Protect your personal files and passwords with encryption.",
+    "size": 57,
+    "reviews": 22000,
+    "ratingAvg": 4.6,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 6300 },
+      { "name": "5 star", "count": 11400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "title": "DocuScan",
+    "companyName": "Paperless Tech",
+    "id": 21,
+    "description": "Scan, edit, and share documents instantly from your mobile.",
+    "size": 52,
+    "reviews": 28000,
+    "ratingAvg": 4.5,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 7800 },
+      { "name": "5 star", "count": 14500 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
+    "title": "ChatLink Messenger",
+    "companyName": "NextWave Labs",
+    "id": 22,
+    "description": "ChatLink Messenger is a modern communication app designed to keep you connected with friends and family through instant messaging, voice, and video calls. It offers end-to-end encryption for secure conversations and seamless file sharing. Users can create group chats, share stories, and even customize chat themes. Its lightweight design ensures smooth performance even on low-end devices. Stay connected anywhere, anytime, with ChatLink’s intuitive and fast interface.",
+    "size": 85,
+    "reviews": 154000,
+    "ratingAvg": 4.6,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 2500 },
+      { "name": "2 star", "count": 4100 },
+      { "name": "3 star", "count": 9800 },
+      { "name": "4 star", "count": 23000 },
+      { "name": "5 star", "count": 114600 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f",
+    "title": "TaskFlow Pro",
+    "companyName": "ZenByte Technologies",
+    "id": 23,
+    "description": "TaskFlow Pro is an all-in-one productivity and task management app that helps you organize your day effortlessly. With smart reminders, project tracking, and team collaboration tools, it’s built for individuals and professionals alike. You can create goals, set deadlines, and monitor your daily progress using interactive charts. The sleek interface makes planning enjoyable and effective. Boost your focus and productivity with TaskFlow Pro’s powerful automation features.",
+    "size": 62,
+    "reviews": 98300,
+    "ratingAvg": 4.8,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1900 },
+      { "name": "3 star", "count": 7600 },
+      { "name": "4 star", "count": 18000 },
+      { "name": "5 star", "count": 70000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1553456558-aff63285bddc",
+    "title": "FitTrack Daily",
+    "companyName": "CoreSync Ltd.",
+    "id": 24,
+    "description": "FitTrack Daily is your personalized fitness companion, designed to track workouts, monitor calories, and analyze your health trends. It integrates seamlessly with smartwatches and fitness bands for accurate tracking. The app offers tailored workout plans and nutrition advice based on your fitness goals. With AI-powered progress analysis, you can stay motivated and achieve results faster. Whether you’re a beginner or an athlete, FitTrack Daily makes fitness simple and engaging.",
+    "size": 94,
+    "reviews": 208000,
+    "ratingAvg": 4.7,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 3600 },
+      { "name": "2 star", "count": 5900 },
+      { "name": "3 star", "count": 12500 },
+      { "name": "4 star", "count": 35000 },
+      { "name": "5 star", "count": 151000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1590608897129-79da98d159d4",
+    "title": "PhotoVerse Studio",
+    "companyName": "ApertureWorks",
+    "id": 25,
+    "description": "PhotoVerse Studio is an advanced photo editing app built for professionals and hobbyists alike. It offers a full range of tools including filters, effects, layers, and AI background removal. With one-tap retouching and high-quality export options, creating stunning visuals has never been easier. The app supports RAW file editing and cloud sync for cross-device access. Whether for social media or photography portfolios, PhotoVerse makes editing fast, flexible, and fun.",
+    "size": 112,
+    "reviews": 134000,
+    "ratingAvg": 4.5,
+    "downloads": 4900000,
+    "ratings": [
+      { "name": "1 star", "count": 4700 },
+      { "name": "2 star", "count": 6300 },
+      { "name": "3 star", "count": 11000 },
+      { "name": "4 star", "count": 29000 },
+      { "name": "5 star", "count": 83000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3",
+    "title": "BudgetBuddy",
+    "companyName": "FinSync Solutions",
+    "id": 26,
+    "description": "BudgetBuddy helps you manage your money wisely through smart budgeting and expense tracking. The app categorizes your spending automatically and visualizes it using clean, interactive charts. It includes features for goal-based savings and bill reminders. Security is ensured with bank-level encryption and local data control. With BudgetBuddy, financial awareness and discipline become effortless parts of your daily routine.",
+    "size": 70,
+    "reviews": 87000,
+    "ratingAvg": 4.4,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 2900 },
+      { "name": "2 star", "count": 5100 },
+      { "name": "3 star", "count": 8900 },
+      { "name": "4 star", "count": 22000 },
+      { "name": "5 star", "count": 48000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980",
+    "title": "MindEase",
+    "companyName": "Tranquil Apps",
+    "id": 27,
+    "description": "MindEase offers guided meditations, breathing exercises, and sleep stories to help reduce stress and improve mindfulness. It features expert-curated programs that adapt to your personal emotional needs. The soothing soundscapes and daily mood tracker encourage a balanced lifestyle. MindEase integrates seamlessly with wearable devices for real-time stress monitoring. It’s your pocket companion for achieving calm and clarity every day.",
+    "size": 58,
+    "reviews": 123000,
+    "ratingAvg": 4.8,
+    "downloads": 5500000,
+    "ratings": [
+      { "name": "1 star", "count": 1900 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 7100 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 86600 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+    "title": "EduQuest Learn",
+    "companyName": "BrightPath Education",
+    "id": 28,
+    "description": "EduQuest Learn is an interactive learning platform offering thousands of online courses and quizzes. From coding to art, you can learn new skills with expert-led tutorials and progress tracking. It also provides certificates upon course completion to boost your professional profile. The app adapts to your learning style with AI-powered recommendations. Whether for personal growth or career advancement, EduQuest Learn empowers learners worldwide.",
+    "size": 102,
+    "reviews": 202000,
+    "ratingAvg": 4.7,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 5800 },
+      { "name": "3 star", "count": 13200 },
+      { "name": "4 star", "count": 42000 },
+      { "name": "5 star", "count": 137000 }
+    ]
+  }
+]
