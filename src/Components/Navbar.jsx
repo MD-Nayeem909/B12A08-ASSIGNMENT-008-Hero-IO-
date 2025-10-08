@@ -1,16 +1,16 @@
+import { faGithub } from "@fortawesome/free-brands-svg-icons/faGithub";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import React from "react";
-import { Link, NavLink } from "react-router";
+import { NavLink } from "react-router";
+
 
 const Navbar = () => {
-  //   const links =(
-  //     <Link to="/">Home</Link>,
-  //     <Link to="/apps">Apps</Link>,
-  // );
+  
   return (
     <div className="bg-base-100 shadow-sm">
-      <div className="navbar max-w-screen-xl mx-auto">
-        <div className="navbar-start mx-7">
-          <div className="dropdown">
+      <div className="navbar container mx-auto">
+        <div className="navbar-start">
+          <div className="dropdown mr-3">
             <div tabIndex={0} className="lg:hidden">
               <label className="btn btn-circle swap swap-rotate">
                 {/* this hidden checkbox controls the state */}
@@ -56,7 +56,7 @@ const Navbar = () => {
           </div>
           <div className="flex items-center gap-2">
             <img src="/logo.png" alt="" className="h-9 " />
-            <a href="/" className="text-xl font-bold">
+            <a href="/" className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-indigo-500 to-purple-500 ">
               HERO.IO
             </a>
           </div>
@@ -74,8 +74,8 @@ const Navbar = () => {
             </li>
           </ul>
         </div>
-        <div className="navbar-end mx-7">
-          <a className="btn">Contribute</a>
+        <div className="navbar-end">
+          <NavLink to='https://github.com/MD-Nayeem909' className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white"> <FontAwesomeIcon icon={faGithub} size="xl" />Contribute</NavLink>
         </div>
       </div>
     </div>
