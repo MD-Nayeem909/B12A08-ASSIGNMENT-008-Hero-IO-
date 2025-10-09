@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "motion/react"
-import Cat from '../../assets/App-Error-Cat.png'
+import Cat from '../../assets/App-Error.png'
 
 const AppNotFound = () => {
   return (

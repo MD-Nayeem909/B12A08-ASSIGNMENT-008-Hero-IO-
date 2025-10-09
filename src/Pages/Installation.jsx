@@ -1,7 +1,9 @@
 import { Download, Star } from "lucide-react";
 import React, { useEffect, useState } from "react";
+import { toast } from "react-toastify";
 
 const Installation = () => {
+  const notify = () => toast("App Is Uninstalled!");
   const [sortOrder, setSortOrder] = useState();
   const [installed, setInstalled] = useState([]);
   useEffect(() => {
@@ -9,7 +11,7 @@ const Installation = () => {
     if (saveInstalled) setInstalled(saveInstalled);
   }, []);
 
-  const sortedItem = () => {
+  const sortedItem = (() => {
     if (sortOrder === "downloads-asc") {
       return [...installed].sort((a, b) => a.downloads - b.downloads);
     } else if (sortOrder === "downloads-dsc") {
@@ -17,6 +19,14 @@ const Installation = () => {
     } else {
       return installed;
     }
+  })();
+
+  const handleRemoveToInstallation = (id) => {
+    const existingList = JSON.parse(localStorage.getItem("Installation"));
+    let updatedList = existingList.filter((data) => data.id !== id);
+    setInstalled((prev) => prev.filter((data) => data.id !== id));
+    localStorage.setItem("Installation", JSON.stringify(updatedList));
+    notify();
   };
 
   return (
@@ -31,7 +41,7 @@ const Installation = () => {
       </div>
       <div className="flex justify-between items-center mx-2">
         <p className="text-2xl font-semibold text-[#001931]">
-          {installed.length} Apps Found
+          {sortedItem.length} Apps Found
         </p>
         <fieldset className="fieldset">
           <select
@@ -46,7 +56,7 @@ const Installation = () => {
           </select>
         </fieldset>
       </div>
-      {sortedItem().map((card) => (
+      {sortedItem.map((card) => (
         <div
           className="flex justify-between items-center bg-white p-4 rounded-[6px] my-4 mx-2"
           key={card.id}
@@ -76,7 +86,12 @@ const Installation = () => {
               </div>
             </div>
           </div>
-          <button className="btn bg-[#00D390] text-white">Uninstall</button>
+          <button
+            onClick={() => handleRemoveToInstallation(card.id)}
+            className="btn bg-[#00D390] text-white"
+          >
+            Uninstall
+          </button>
         </div>
       ))}
     </div>

@@ -5,12 +5,15 @@ import Apps from "../Pages/Apps";
 import Home from "../Pages/Home";
 import Installation from "../Pages/Installation";
 import AppDetails from "../Pages/AppDetails";
+import AppNotFound from "../Pages/ErrorPages/AppNotFound";
+import ErrorPage from "../Pages/ErrorPages/ErrorPage";
+import PageNotFound from "../Pages/ErrorPages/PageNotFound";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <Root />,
-    
+    errorElement: <ErrorPage />,
     hydrateFallbackElement: <div>Loading...</div>,
     children: [
       {
@@ -28,13 +31,14 @@ const router = createBrowserRouter([
       {
         path: "/details/:id",
         element: <AppDetails />,
+        errorElement: <AppNotFound />,
+      },
+      {
+        path: "*",
+        element: <PageNotFound />,
       },
     ],
   },
-  //   {
-  //     path: "*",
-  //     element: <ErrorPage />,
-  //   },
 ]);
 
 export default router;

@@ -3,7 +3,10 @@ import { useRouteError } from "react-router";
 
 const ErrorPage = () => {
   const error = useRouteError();
+  console.log(error);
+  
   return <div>{error.message}</div>;
+  
 };
 
 export default ErrorPage;

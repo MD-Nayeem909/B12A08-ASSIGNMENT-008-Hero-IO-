@@ -49,7 +49,7 @@ const Apps = () => {
         </label>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 my-10">
+      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 my-10">
         {searchedItems.map((app) => (
           <AppCard key={app.id} app={app}></AppCard>
         ))}

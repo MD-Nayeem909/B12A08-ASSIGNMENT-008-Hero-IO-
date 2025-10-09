@@ -2,27 +2,47 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faStar } from "@fortawesome/free-solid-svg-icons";
 import { faThumbsUp } from "@fortawesome/free-solid-svg-icons";
 import { Download } from "lucide-react";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { useLocation } from "react-router";
+import { toast } from "react-toastify";
 
 const AppDetailsCard = () => {
+  const notify = () => toast("Your App Is Installed!");
+  const [installation, setInstallation]=useState(false)
   const { state } = useLocation();
-  const { title, companyName, downloads, ratingAvg, reviews, image,size } = state;
+  const { title, companyName, downloads, ratingAvg, reviews, image, size } =
+    state;
   const formattedDownloads = (downloads / 1_000_000).toFixed(1) + "M";
   const formattedReviews = (reviews / 1_000).toFixed(1) + "K";
 
-  const handleAddToInstallation = () => {
-    const existingList = JSON.parse(localStorage.getItem('Installation'));
+  const handleAddToInstallation = (e) => {
+    // e.target.disabled=true
+    // e.target.innerText = "Installing...";
+    setInstallation(true)
+    setTimeout(() => {
+      e.target.innerText = "Installed";
+      notify();
+    }, 1000);
+
+    const existingList = JSON.parse(localStorage.getItem("Installation"));
     let updatedList = [];
     if (existingList) {
-      const isDuplicate = existingList.some(data => data.id === state.id)
-      if(isDuplicate) return alert('App Is Already Installed')
-      updatedList = [...existingList, state]
-    }else{
-      updatedList.push(state)
+      const isDuplicate = existingList.some((data) => data.id === state.id);
+      if (isDuplicate) return alert("App Is Already Installed");
+      updatedList = [...existingList, state];
+    } else {
+      updatedList.push(state);
     }
-    localStorage.setItem('Installation', JSON.stringify(updatedList))
+    localStorage.setItem("Installation", JSON.stringify(updatedList));
   };
+
+  useEffect(() => {
+    const saveInstalled = JSON.parse(localStorage.getItem("Installation"));
+    const isDuplicate = saveInstalled.some((data) => data.id === state.id);
+      if (isDuplicate) setInstallation(true)
+  }, []);
+
+
 
   return (
     <div className="card card-side shadow-sm container mx-auto flex flex-col md:flex-row">
@@ -65,10 +85,11 @@ const AppDetailsCard = () => {
         </div>
         <div className="card-actions justify-start">
           <button
-            onClick={() => handleAddToInstallation()}
-            className="btn bg-[#00D390] text-white"
+            onClick={(e) => handleAddToInstallation(e)}
+            className={`btn bg-[#00D390] text-white ${installation ? "bg-gradient-to-br from-indigo-500 to-purple-500" : ""}`}
+            disabled={installation}
           >
-            Install Now ({size} MB)
+            {installation ? "Installed" : `Install Now (${size} MB)`}
           </button>
         </div>
       </div>

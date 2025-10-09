@@ -12,14 +12,14 @@ const AppCard = ({ app }) => {
   };
   return (
     <div
-      className="card bg-base-100 w-full hover:shadow-xl mx-auto p-4"
+      className="card bg-base-100 w-full hover:shadow-xl mx-auto p-4 rounded-lg cursor-pointer transition duration-500 hover:scale-105 ease-in-out"
       onClick={() => navigatePage(id)}
     >
-      <figure>
+      <figure className="">
         <img
           src={image}
           alt={title}
-          className="h-90 w-full object-cover rounded-lg"
+          className="h-90 w-full object-cover  rounded-lg"
         />
       </figure>
       <div className="">

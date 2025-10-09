@@ -1,11 +1,10 @@
 import { faGithub } from "@fortawesome/free-brands-svg-icons/faGithub";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import React from "react";
-import { NavLink } from "react-router";
-
+import { NavLink, useLocation } from "react-router";
 
 const Navbar = () => {
-  
+  const location = useLocation();
   return (
     <div className="bg-base-100 shadow-sm">
       <div className="navbar container mx-auto">
@@ -56,7 +55,10 @@ const Navbar = () => {
           </div>
           <div className="flex items-center gap-2">
             <img src="/logo.png" alt="" className="h-9 " />
-            <a href="/" className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-indigo-500 to-purple-500 ">
+            <a
+              href="/"
+              className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-indigo-500 to-purple-500 "
+            >
               HERO.IO
             </a>
           </div>
@@ -64,7 +66,9 @@ const Navbar = () => {
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
             <li>
-              <NavLink to="/">Home</NavLink>
+              <NavLink to="/" className={location.pathname === "/" ? "active" : ""}>
+                Home
+              </NavLink>
             </li>
             <li>
               <NavLink to="/apps">Apps</NavLink>
@@ -75,7 +79,14 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end">
-          <NavLink to='https://github.com/MD-Nayeem909' className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white"> <FontAwesomeIcon icon={faGithub} size="xl" />Contribute</NavLink>
+          <NavLink
+            to="https://github.com/MD-Nayeem909"
+            className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white"
+          >
+            {" "}
+            <FontAwesomeIcon icon={faGithub} size="xl" />
+            Contribute
+          </NavLink>
         </div>
       </div>
     </div>
