@@ -5,8 +5,6 @@ import { useLocation } from "react-router";
 
 const AppDetails = () => {
   const { state } = useLocation();
-  console.log(state);
-  
   const { description } = state;
 
   return (

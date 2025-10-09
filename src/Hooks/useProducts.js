@@ -7,7 +7,7 @@ const useProducts = () => {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    axios("./appsData.json")
+    axios("../appsData.json")
       .then((data) => setProducts(data.data))
       .catch((err) => setError(err))
       .finally(() => setLoading(false));
