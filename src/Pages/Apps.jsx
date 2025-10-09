@@ -1,10 +1,17 @@
-import React from "react";
+import React, { useState } from "react";
 import AppCard from "../Components/AppCard";
 import useProducts from "../Hooks/useProducts";
 
 const Apps = () => {
-    const data = useProducts();
-    const appData = data.products;
+  const { products } = useProducts();
+  const [search, setSearch] = useState("");
+  const term = search.trim().toLowerCase();
+  const searchedItems = term
+    ? products.filter((product) =>
+        product.title.toLocaleLowerCase().includes(term)
+      )
+    : products;
+
   return (
     <div className="container mx-auto my-20 text-center">
       <h2 className="text-5xl font-bold mb-4">Our All Applications</h2>
@@ -13,9 +20,9 @@ const Apps = () => {
       </p>
       <div className="flex flex-col md:flex-row items-center justify-between mt-10">
         <p className="text-2xl font-semibold text-[#001931] my-4">
-          <span>({appData.length}) Apps Found</span>
+          <span>({searchedItems.length}) Apps Found</span>
         </p>
-        <label className="input outline-0">
+        <label className="input border-0">
           <svg
             className="h-[1.5em] opacity-50"
             xmlns="http://www.w3.org/2000/svg"
@@ -32,14 +39,20 @@ const Apps = () => {
               <path d="m21 21-4.3-4.3"></path>
             </g>
           </svg>
-          <input type="search" className="grow" placeholder="Search Apps" />
+          <input
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            type="search"
+            placeholder="Search Apps"
+            className="placeholder:text-gray-500 placeholder:italic"
+          />
         </label>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 my-10">
-       {
-        appData.map(app => <AppCard key={app.id} app={app}></AppCard>)
-       }
+        {searchedItems.map((app) => (
+          <AppCard key={app.id} app={app}></AppCard>
+        ))}
       </div>
     </div>
   );
