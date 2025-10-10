@@ -12,14 +12,14 @@ const AppCard = ({ app }) => {
   };
   return (
     <div
-      className="card bg-base-100 w-full hover:shadow-xl mx-auto p-4 rounded-lg cursor-pointer transition duration-500 hover:scale-105 ease-in-out"
+      className="card bg-base-100 shadow-lg hover:shadow-2xl mx-auto p-4 rounded-lg cursor-pointer transform transition-all duration-300 hover:-translate-y-3 ease-in-out"
       onClick={() => navigatePage(id)}
     >
-      <figure className="">
+      <figure className="w-full">
         <img
           src={image}
           alt={title}
-          className="h-90 w-full object-cover  rounded-lg"
+          className="w-80 aspect-[1/1] object-cover rounded-lg"
         />
       </figure>
       <div className="">
@@ -27,7 +27,7 @@ const AppCard = ({ app }) => {
           {title}
           <div className="badge badge-secondary">{ratingAvg}</div>
         </h2>
-        <div className="card-actions justify-between">
+        <div className="card-actions flex justify-between">
           <div className="badge p-4 text-[18px] text-[#00D390] bg-[#F1F5E8]">
             <Download size={20} color="#00D390" />
             {formattedDownloads}

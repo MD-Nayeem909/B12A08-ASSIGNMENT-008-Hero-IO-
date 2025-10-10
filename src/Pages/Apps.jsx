@@ -3,7 +3,7 @@ import AppCard from "../Components/AppCard";
 import useProducts from "../Hooks/useProducts";
 
 const Apps = () => {
-  const { products } = useProducts();
+  const { products, loading } = useProducts();
   const [search, setSearch] = useState("");
   const term = search.trim().toLowerCase();
   const searchedItems = term
@@ -22,38 +22,29 @@ const Apps = () => {
         <p className="text-2xl font-semibold text-[#001931] my-4">
           <span>({searchedItems.length}) Apps Found</span>
         </p>
-        <label className="input border-0">
-          <svg
-            className="h-[1.5em] opacity-50"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-          >
-            <g
-              strokeLinejoin="round"
-              strokeLinecap="round"
-              strokeWidth="2.5"
-              fill="none"
-              stroke="currentColor"
-            >
-              <circle cx="11" cy="11" r="8"></circle>
-              <path d="m21 21-4.3-4.3"></path>
-            </g>
-          </svg>
+        <label className=" border-0">
           <input
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             type="search"
             placeholder="Search Apps"
-            className="placeholder:text-gray-500 placeholder:italic"
+            className="rounded-lg border border-gray-200 px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-200"
           />
         </label>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 my-10">
-        {searchedItems.map((app) => (
-          <AppCard key={app.id} app={app}></AppCard>
-        ))}
-      </div>
+      {
+        loading ? (
+          <div className="flex justify-center items-center h-96">
+            <span className="loading loading-infinity w-64 opacity-70 bg-gradient-to-br from-indigo-500 to-purple-500"></span>
+          </div>
+        ) :
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8 w-11/12 mx-auto">
+          {searchedItems.map((app) => (
+            <AppCard key={app.id} app={app}></AppCard>
+          ))}
+        </div>
+      }
     </div>
   );
 };

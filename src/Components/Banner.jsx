@@ -3,34 +3,41 @@ import BannerImage from "../assets/hero.png";
 import useProducts from "../Hooks/useProducts";
 
 const Banner = () => {
-  const {products} = useProducts();
-  const totalDownloads = products.reduce((total, product) => total + (product.downloads || 0), 0);
-  const totalReviews = products.reduce((total, product) => total + (product.reviews || 0), 0);
+  const { products } = useProducts();
+  const totalDownloads = products.reduce(
+    (total, product) => total + (product.downloads || 0),
+    0
+  );
+  const totalReviews = products.reduce(
+    (total, product) => total + (product.reviews || 0),
+    0
+  );
   const activeApps = products.length;
 
-  const formattedDownloads = (totalDownloads / 1_000_000).toFixed(1) + 'M';
-  const formattedReviews = (totalReviews / 1_000).toFixed(1) + 'K';
-
+  const formattedDownloads = (totalDownloads / 1_000_000).toFixed(1) + "M";
+  const formattedReviews = (totalReviews / 1_000).toFixed(1) + "K";
 
   return (
-    <div className="flex flex-col items-center md:mt-20 md:mb-20 max-w-screen-2xl mx-auto">
-      <div className="max-w-4xl text-center">
-        <h1 className="text-5xl font-bold  text-[#001931]">
+    <div className="flex flex-col items-center md:mt-20 md:mb-20 mx-auto">
+      <div className="flex flex-col items-center gap-4 my-6 text-center">
+        <h1 className="text-5xl font-bold text-[#001931]">
           We Build <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-br from-indigo-500 to-purple-500 font-black">
+          <span className="text-transparent bg-clip-text bg-gradient-to-br from-indigo-500 to-purple-500 font-black rounded-lg hover:bg-gradient-to-br hover:from-indigo-600 hover:to-purple-600">
             {" "}
             Productive
           </span>{" "}
           Apps
         </h1>
-        <p className="text-center mt-4 text-lg md:text-xl max-w-4xl text-[#627382]">
+        <p className="text-center text-lg  max-w-4xl text-[#627382]">
           Hero.io is a powerful and easy-to-use platform for building web
           applications. With Hero.io, you can create stunning, responsive, and
           high-performance apps in no time.
         </p>
       </div>
-      <div className="mt-6">
-        <button className="btn btn-primary mr-4">Google Play</button>
+      <div className=" flex justify-center gap-4">
+        <button className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white hover:bg-gradient-to-br hover:from-indigo-600 hover:to-purple-600">
+          Google Play
+        </button>
         <button className="btn btn-outline">App Store</button>
       </div>
       <div className="mt-6 flex justify-center w-full">

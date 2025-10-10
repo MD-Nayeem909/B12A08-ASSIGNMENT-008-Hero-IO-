@@ -8,6 +8,8 @@ import AppDetails from "../Pages/AppDetails";
 import AppNotFound from "../Pages/ErrorPages/AppNotFound";
 import ErrorPage from "../Pages/ErrorPages/ErrorPage";
 import PageNotFound from "../Pages/ErrorPages/PageNotFound";
+import AboutUs from "../Pages/AboutUs";
+import ContactUs from "../Pages/ContactUs";
 
 const router = createBrowserRouter([
   {
@@ -32,6 +34,14 @@ const router = createBrowserRouter([
         path: "/details/:id",
         element: <AppDetails />,
         errorElement: <AppNotFound />,
+      },
+      {
+        path: "/about",
+        element: <AboutUs />,
+      },
+      {
+        path: "/contact",
+        element: <ContactUs />,
       },
       {
         path: "*",

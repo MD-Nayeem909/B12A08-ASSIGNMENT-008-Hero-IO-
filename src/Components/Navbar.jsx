@@ -81,7 +81,7 @@ const Navbar = () => {
         <div className="navbar-end">
           <NavLink
             to="https://github.com/MD-Nayeem909"
-            className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white"
+            className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white rounded-lg hover:bg-gradient-to-br hover:from-indigo-600 hover:to-purple-600"
           >
             {" "}
             <FontAwesomeIcon icon={faGithub} size="xl" />

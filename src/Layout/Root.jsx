@@ -8,7 +8,9 @@ const Root = () => {
   return (
     <div className="flex flex-col min-h-screen justify-between">
       <Navbar></Navbar>
+      <div className="min-h-[calc(100vh-288px)]">
       <Outlet></Outlet>
+      </div>
       <Footer></Footer>
       <ToastContainer />
     </div>

@@ -4,7 +4,7 @@ import Cat from '../../assets/App-Error.png'
 
 const AppNotFound = () => {
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 text-center px-4">
+    <div className="flex flex-col items-center justify-center text-center p-4 min-h-[calc(100vh-288px)]">
       {/* Animated Illustration */}
       <motion.div
         className="w-72 h-72 mb-6"
