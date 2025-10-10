@@ -1,6 +1,9 @@
 import React from "react";
 import BannerImage from "../assets/hero.png";
 import useProducts from "../Hooks/useProducts";
+import { Link } from "react-router";
+import GoogleApp from "../assets/Google-app.png";
+import AppleApp from "../assets/Apple-app-icon.png";
 
 const Banner = () => {
   const { products } = useProducts();
@@ -35,10 +38,12 @@ const Banner = () => {
         </p>
       </div>
       <div className=" flex justify-center gap-4">
-        <button className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white hover:bg-gradient-to-br hover:from-indigo-600 hover:to-purple-600">
+        <Link className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white hover:bg-gradient-to-br hover:from-indigo-600 hover:to-purple-600">
+          <img src={GoogleApp} alt="" className="w-6 mr-1"/>
           Google Play
-        </button>
-        <button className="btn btn-outline">App Store</button>
+        </Link>
+        <Link className="btn btn-outline"
+        ><img src={AppleApp} alt="" className="w-6 mr-1"/>App Store</Link>
       </div>
       <div className="mt-6 flex justify-center w-full">
         <img src={BannerImage} alt="" className="w-3xl" />

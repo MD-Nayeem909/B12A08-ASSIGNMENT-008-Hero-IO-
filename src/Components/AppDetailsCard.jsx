@@ -22,7 +22,7 @@ const AppDetailsCard = () => {
     setTimeout(() => {
       e.target.innerText = "Installed";
       notify();
-    }, 1000);
+    }, 3000);
 
     const existingList = JSON.parse(localStorage.getItem("Installation"));
     let updatedList = [];

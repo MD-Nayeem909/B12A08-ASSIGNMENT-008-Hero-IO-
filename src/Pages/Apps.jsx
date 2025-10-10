@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import AppCard from "../Components/AppCard";
 import useProducts from "../Hooks/useProducts";
+import { Search } from "lucide-react";
 
 const Apps = () => {
   const { products, loading } = useProducts();
@@ -23,12 +24,13 @@ const Apps = () => {
           <span>({searchedItems.length}) Apps Found</span>
         </p>
         <label className=" border-0">
+          <Search size={20} className="absolute ml-3 mt-2 opacity-30"/>
           <input
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             type="search"
             placeholder="Search Apps"
-            className="rounded-lg border border-gray-200 px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-200"
+            className="rounded-lg border border-gray-200 px-9 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-200"
           />
         </label>
       </div>
