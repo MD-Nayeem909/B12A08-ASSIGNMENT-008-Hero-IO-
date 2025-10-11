@@ -38,11 +38,11 @@ const Banner = () => {
         </p>
       </div>
       <div className=" flex justify-center gap-4">
-        <Link className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white hover:bg-gradient-to-br hover:from-indigo-600 hover:to-purple-600">
+        <Link to={"https://play.google.com/store/apps?hl=en"} className="btn bg-gradient-to-br from-indigo-500 to-purple-500 text-white hover:bg-gradient-to-br hover:from-indigo-600 hover:to-purple-600">
           <img src={GoogleApp} alt="" className="w-6 mr-1"/>
           Google Play
         </Link>
-        <Link className="btn btn-outline"
+        <Link to={"https://www.apple.com/app-store/"} className="btn btn-outline"
         ><img src={AppleApp} alt="" className="w-6 mr-1"/>App Store</Link>
       </div>
       <div className="mt-6 flex justify-center w-full">

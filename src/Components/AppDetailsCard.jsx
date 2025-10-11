@@ -1,14 +1,14 @@
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faStar } from "@fortawesome/free-solid-svg-icons";
-import { faThumbsUp } from "@fortawesome/free-solid-svg-icons";
-import { Download } from "lucide-react";
+import Ratings from "../assets/icon-ratings.png";
+import ThumbsUp from "../assets/icon-review.png";
+import Download from "../assets/icon-downloads.png";
 import React, { useEffect, useState } from "react";
 import { useLocation } from "react-router";
 import { toast } from "react-toastify";
+import Swal from "sweetalert2";
 
 const AppDetailsCard = () => {
   const notify = () => toast("Your App Is Installed!");
-  const [installation, setInstallation]=useState(false)
+  const [installation, setInstallation] = useState(false);
   const { state } = useLocation();
   const { title, companyName, downloads, ratingAvg, reviews, image, size } =
     state;
@@ -16,19 +16,22 @@ const AppDetailsCard = () => {
   const formattedReviews = (reviews / 1_000).toFixed(1) + "K";
 
   const handleAddToInstallation = (e) => {
-    // e.target.disabled=true
-    // e.target.innerText = "Installing...";
-    setInstallation(true)
+    setInstallation(true);
     setTimeout(() => {
       e.target.innerText = "Installed";
-      notify();
-    }, 3000);
+      if (!installation) notify();
+    }, 1000);
 
     const existingList = JSON.parse(localStorage.getItem("Installation"));
     let updatedList = [];
     if (existingList) {
       const isDuplicate = existingList.some((data) => data.id === state.id);
-      if (isDuplicate) return alert("App Is Already Installed");
+      if (isDuplicate)
+        return Swal.fire({
+          title: "App is already installed!",
+          icon: "success",
+          draggable: true,
+        });
       updatedList = [...existingList, state];
     } else {
       updatedList.push(state);
@@ -38,11 +41,10 @@ const AppDetailsCard = () => {
 
   useEffect(() => {
     const saveInstalled = JSON.parse(localStorage.getItem("Installation"));
+    if (!saveInstalled) return;
     const isDuplicate = saveInstalled.some((data) => data.id === state.id);
-      if (isDuplicate) setInstallation(true)
+    if (isDuplicate) setInstallation(true);
   }, []);
-
-
 
   return (
     <div className="card card-side shadow-sm container mx-auto flex flex-col md:flex-row">
@@ -62,21 +64,24 @@ const AppDetailsCard = () => {
           <div className="stats flex flex-col md:flex-row">
             <div className="stat">
               <div className="stat-desc">
-                <Download size={30} color="#00D390" />
+                {/* <Download size={30} color="#00D390" /> */}
+                <img src={Download} alt="Download" className="w-10" />
               </div>
               <div className="stat-title font-medium">Downloads</div>
               <div className="stat-value">{formattedDownloads}</div>
             </div>
             <div className="stat">
               <div className="">
-                <FontAwesomeIcon icon={faStar} size="2x" color="#FF8811" />
+                {/* <FontAwesomeIcon icon={faStar} size="2x" color="#FF8811" /> */}
+                <img src={Ratings} alt="Ratings" className="w-10" />
               </div>
               <div className="stat-title font-medium">Average Ratings</div>
               <div className="stat-value">{ratingAvg}</div>
             </div>
             <div className="stat">
               <div className="text-indigo-500">
-                <FontAwesomeIcon icon={faThumbsUp} bounce size="2x" color="" />
+                {/* <FontAwesomeIcon icon={faThumbsUp} bounce size="2x" color="" /> */}
+                <img src={ThumbsUp} alt="Review" className="w-10" />
               </div>
               <div className="stat-title font-medium">Total Reviews</div>
               <div className="stat-value">{formattedReviews}</div>
@@ -86,10 +91,17 @@ const AppDetailsCard = () => {
         <div className="card-actions justify-start">
           <button
             onClick={(e) => handleAddToInstallation(e)}
-            className={`btn bg-[#00D390] text-white ${installation ? "bg-gradient-to-br from-indigo-500 to-purple-500" : ""}`}
-            disabled={installation}
+            className={`btn bg-[#00D390] text-white ${
+              installation
+                ? "bg-gradient-to-br from-indigo-500 to-purple-500"
+                : ""
+            }`}
           >
-            {installation ? "Installed" : `Install Now (${size} MB)`}
+            {installation ? (
+              <span className="loading loading-spinner loading-xs"></span>
+            ) : (
+              `Install Now (${size} MB)`
+            )}
           </button>
         </div>
       </div>

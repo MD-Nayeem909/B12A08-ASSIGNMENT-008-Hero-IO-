@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import AppCard from "../Components/AppCard";
 import useProducts from "../Hooks/useProducts";
 import { Search } from "lucide-react";
+import AppNotFound from "./ErrorPages/AppNotFound";
 
 const Apps = () => {
   const { products, loading } = useProducts();
@@ -24,7 +25,7 @@ const Apps = () => {
           <span>({searchedItems.length}) Apps Found</span>
         </p>
         <label className=" border-0">
-          <Search size={20} className="absolute ml-3 mt-2 opacity-30"/>
+          <Search size={20} className="absolute ml-3 mt-2 opacity-30" />
           <input
             value={search}
             onChange={(e) => setSearch(e.target.value)}
@@ -35,18 +36,17 @@ const Apps = () => {
         </label>
       </div>
 
-      {
-        loading ? (
-          <div className="flex justify-center items-center h-96">
-            <span className="loading loading-infinity w-64 opacity-70 bg-gradient-to-br from-indigo-500 to-purple-500"></span>
-          </div>
-        ) :
-        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8 w-11/12 mx-auto">
+      {loading ? (
+        <div className="flex justify-center items-center h-96">
+          <span className="loading loading-infinity w-64 opacity-70 bg-gradient-to-br from-indigo-500 to-purple-500"></span>
+        </div>
+      ) : searchedItems.length === 0 ? <AppNotFound></AppNotFound> : (
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8 mx-auto">
           {searchedItems.map((app) => (
             <AppCard key={app.id} app={app}></AppCard>
           ))}
         </div>
-      }
+      )}
     </div>
   );
 };
